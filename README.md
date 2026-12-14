@@ -10,7 +10,7 @@
 <!-- PROFILE PICTURE — replace with your actual GitHub username -->
 <img src="https://github.com/[yourusername].png" width="100" style="border-radius:50%"/>
 
-# [Your Name]
+# Brianna D. Canlas
 
 <!-- Typing animation — edit the 'lines' param to change the phrases -->
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=[CS+Student];[Web+Developer];[Always+Learning])](https://git.io/typing-svg)
@@ -25,12 +25,12 @@
 <!-- ABOUT — Keep it concise. Recruiters skim.           -->
 ## About
 
-Computer Science student at **[University]**, Year [1/2/3/4].
+Computer Science student at **Angeles University Foundation**, Year 1.
 Focused on [your specialization, e.g. full-stack development / machine learning].
 I build things that [what your work does / who it helps].
 
-- 📍 Based in [City, Country]
-- 🏫 Expected graduation: [Year]
+- 📍 Based in Pampanga, Philippines
+- 🏫 Expected graduation: 2030
 - 💬 Ask me about: [topic], [topic], [topic]
 
 ---
@@ -58,13 +58,13 @@ I build things that [what your work does / who it helps].
 <div align="center">
 
 <!-- Overall stats card -->
-![Stats](https://github-readme-stats.vercel.app/api?username=[yourusername]&show_icons=true&theme=default&hide_border=true&count_private=true)
+![Stats](https://github-readme-stats.vercel.app/api?username=brii-28&show_icons=true&theme=default&hide_border=true&count_private=true)
 
 <!-- Most-used languages card — shows your actual repo language breakdown -->
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=[yourusername]&layout=compact&hide_border=true&theme=default)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=brii-28&layout=compact&hide_border=true&theme=default)
 
 <!-- Contribution streak — shows your daily commit streak -->
-![Streak](https://streak-stats.demolab.com?user=[yourusername]&theme=default&hide_border=true)
+![Streak](https://streak-stats.demolab.com?user=brii-28&theme=default&hide_border=true)
 
 </div>
 
